@@ -179,3 +179,5 @@ npm run build
 2. **Inspect PostgreSQL Atomicity:** Show the newly created row in `bookings`, its audit entry in `booking_history`, and the queued event in `outbox_events`.
 3. **Watch the Event Pipeline Live:** Keep terminals for `npm run worker:outbox` and `npm run worker:notifications` side by side—observe the outbox publisher forward the event to Aiven Kafka and the `notification-service` consumer group process the confirmation email/log idempotently.
 4. **Host Management & Cancellation Event:** Sign in at `/login` (`charan@schedula.app` / `Password123!`), open `/dashboard/bookings`, cancel the booking with a reason, and watch the `appointment-cancelled` event flow through Kafka to the notification worker.
+#   s c h e d u l e  
+ 
